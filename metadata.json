@@ -1,0 +1,6 @@
+{
+  "name": "CapStage — Job & Internship Tracker Agent",
+  "description": "Assistant intelligent de suivi de candidatures de stage et d'emploi : analyse d'offres, vérification exacte des compétences sur le CV, plan de lettre de motivation sans invention et tableau Kanban sécurisé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
